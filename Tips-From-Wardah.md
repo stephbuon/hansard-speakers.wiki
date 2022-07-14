@@ -1,1 +1,0 @@
-Lord can also be viscount Wardah noted speakers with the title "Viscount" can also have the title"Lord." Perhaps write code that considers Lord and Viscount as the same?
