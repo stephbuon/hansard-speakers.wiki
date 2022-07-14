@@ -1,1 +1,0 @@
-We would like a .csv file for deputy chairman. Unfortunately, this data will be hard to collect because Hansard API does not have dates. See: https://api.parliament.uk/historic-hansard/offices/deputy-chairman-of-ways-and-means.
